@@ -1,0 +1,14 @@
+diff --git a/generic/tkFont.c b/generic/tkFont.c
+index 71008bc..9592726 100644
+--- a/generic/tkFont.c
++++ b/generic/tkFont.c
+@@ -262,6 +262,9 @@ static const char *const systemClass[] = {
+ };
+ 
+ static const char *const serifClass[] = {
++#ifdef _WIN32
++    "SimSun", "\345\256\213\344\275\223",
++#endif
+     "times", "palatino", "mincho",
+ 				/* All platforms. */
+     "song ti",			/* Unix. */

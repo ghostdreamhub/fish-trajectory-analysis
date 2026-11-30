@@ -1,0 +1,3 @@
+event,start_s,end_s,x_m,y_m,radius_m
+投喂,5,15,0.30,0.00,0.20
+惊扰,30,35,,,

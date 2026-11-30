@@ -1,0 +1,5 @@
+event,start_s,end_s,fish_id,target_fish_id
+追逐观察,0,40,SYNTH_HIGH,
+追逐,4,6,SYNTH_HIGH,SYNTH_LOW
+追逐,15,18,SYNTH_HIGH,SYNTH_MID
+追逐观察,0,40,SYNTH_LOW,
